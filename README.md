@@ -78,7 +78,7 @@ java -cp out Main
 It prints the 8 lines of Task 6. Your goal: the **same output** from
 
 ```bash
-javac -d out src/com/campus/shop/*/*.java
+javac -d out out src/com/campus/shop/model/Shop.java src/com/campus/shop/model/Product.java src/com/campus/shop/model/Date.java src/com/campus/shop/app/Main.java src/com/campus/shop/util/PriceUtil.java
 java -cp out com.campus.shop.app.Main
 ```
 
