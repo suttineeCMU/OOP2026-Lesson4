@@ -291,7 +291,7 @@ You cannot import both with the same simple name. So **import one, and write the
 Compile everything into `out/`, then run the class by its **full name**:
 
 ```bash
-javac -d out src/com/campus/shop/*/*.java
+javac -d out src/com/campus/shop/model/Shop.java src/com/campus/shop/model/Product.java src/com/campus/shop/model/Date.java src/com/campus/shop/app/Main.java src/com/campus/shop/util/PriceUtil.java
 java -cp out com.campus.shop.app.Main
 ```
 
